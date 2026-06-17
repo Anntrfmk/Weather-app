@@ -1,0 +1,76 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing:border-box;
+}
+.block{
+    display:block;
+    width: 100%;
+    min-height: 100vh;
+    background-image: url('night.jpg');
+    color:white;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+}
+.nowWeather{
+    width: 130px;
+    height: 180px;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 33px;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px); 
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.2);
+}
+menu{
+    width: 100%;
+    display: flex;
+    align-items:center;
+    justify-content:center;
+}
+input{
+    margin-left: 70px;
+    gap: 20px;
+    height: 30px;
+    width: 220px;
+}
+.none{
+    height: 300px;
+}
+.glossy{
+    width: 55px;
+    height: 90px;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 23px;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px); 
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.2);  
+}
+.weekWeather{
+   display: grid;
+   grid-template-columns: repeat(1, 2fr);
+ 
+}
+.five{
+    width: 70px;
+    height: 60px;
+}
+h1{
+    font-size: 27px;
+    margin-left: 10px;
+
+}
+button{
+    background-color:transparent;
+    color:white;
+    border:2px solid white;
+    border-radius: 33px;
+    width: 90px;
+}
+button:hover{
+    cursor: pointer;
+    background-color:white;
+    color:#4A456B;
+}
