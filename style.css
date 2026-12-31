@@ -51,16 +51,18 @@ input{
 .weekWeather{
    display: grid;
    grid-template-columns: repeat(1, 2fr);
- 
+ text-align: center;
 }
 .five{
     width: 70px;
     height: 60px;
 }
+h4{
+ margin-left: 40px;
+}
 h1{
     font-size: 27px;
     margin-left: 10px;
-
 }
 button{
     background-color:transparent;
